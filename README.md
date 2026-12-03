@@ -56,22 +56,13 @@
 
 ---
 
-### 📡 LIVE TELEMETRY & THREAT MATRIX
+### 📡 LIVE TELEMETRY & CONTRIBUTION MATRIX
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mehdi-Khan-Ahamdi&theme=matrix&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mehdi-Khan-Ahamdi&background=0D1117&border=00FF41&stroke=1F2937&ring=00FF41&fire=00E5FF&currStreakNum=00E5FF&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" />
 </div>
 
 <br>
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Mehdi-Khan-Ahamdi&show_icons=true&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00E5FF&text_color=C9D1D9" />
-  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Mehdi-Khan-Ahamdi&theme=matrix&hide_border=true&background=0D1117&ring=00FF41&fire=00E5FF&currStreakLabel=00FF41" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehdi-Khan-Ahamdi&bg_color=0D1117&color=00FF41&line=00FF41&point=00E5FF&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Mehdi-Khan-Ahamdi/Mehdi-Khan-Ahamdi/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
