@@ -1,18 +1,15 @@
-### Security Operations & Infrastructure Portfolio
-
-Focused on **SOC Tier 1 Operations**, **Network Traffic Analysis**, **Log Parsing**, and **Security Automation with Python**.
-
----
-
-###  Live Production Deployment
-
-* **Aliyar Platform** — [https://aliyaar.ir](https://aliyaar.ir/) `(Source Code: Private)`
-  * **Role:** Full-Stack Development, Server Deployment & Infrastructure Security
-  * **Technical Highlights:** Deployed and maintained in a live production environment. Configured DNS records, SSL/TLS (HTTPS) hardening, access control policies, and web server access/error log monitoring to identify automated scans and anomalous requests.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=780&lines=root%40kali%3A~%23+.%2Finit_soc_analyst.sh;SOC+Tier+1+Analyst+%7C+Packet+Forensics+%26+Log+Analysis;Python+Security+Automation+%26+Threat+Detection;Live+Infrastructure+Deployment+%26+Web+Hardening" alt="Typing SVG" />
+</div>
 
 ---
 
-###  Core Technical Stack
-* **Security & Monitoring:** Log Analysis (`/var/log/auth.log`, Windows Event Logs), Packet Inspection (`Wireshark`, `tcpdump`), SIEM Fundamentals (`Wazuh`), IDS/IPS (`Suricata`), OWASP Top 10
-* **Networking & OS:** TCP/IP Stack, DNS, HTTP/HTTPS, Linux CLI (`Kali`, `Ubuntu`), Windows Server & Active Directory Basics
-* **Automation & Backend:** Python, Bash Scripting, C, MySQL
+```yaml
+# ┌──────────────────────────────────────────────────────────────┐
+# │  USER PROFILE  ::  Mehdi-Khan-Ahamdi                         │
+# └──────────────────────────────────────────────────────────────┘
+Role:        "SOC Analyst (Tier 1) & Security Automation Developer"
+OS_Env:      "Kali Linux / Ubuntu Server / Windows Server (AD)"
+Focus:       ["Log Analysis", "Packet Inspection", "SIEM Triage", "OWASP Top 10"]
+Languages:   ["Python", "Bash", "C", "SQL (MySQL)", "JavaScript"]
+Status:      "Active — Available for 24/7 SOC Shift Operations"
