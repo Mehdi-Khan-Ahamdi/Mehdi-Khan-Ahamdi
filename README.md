@@ -1,73 +1,46 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:002B11,100:00FF41&height=215&section=header&text=MEHDI%20KHAN-AHMADI&fontSize=40&fontColor=00FF41&animation=fadeIn&fontAlignY=36&desc=SOC%20ANALYST%20%2F%2F%20PACKET%20FORENSICS%20%2F%2F%20SECURITY%20AUTOMATION&descAlignY=57&descSize=15&descColor=00E5FF" width="100%" />
+<div align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00FF41&background=0D111700&vCenter=true&width=680&lines=Hello%2C+friend.;Control+is+an+illusion.+Packet+visibility+isn't.;root%40kali%3A~%23+tcpdump+-i+any+-nn+-vvv" alt="fsociety terminal" />
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=00FF41&center=true&vCenter=true&width=820&lines=%5B%2B%5D+Initializing+Blue+Team+Defense+Engine...;%5B*%5D+SOC+Tier+1+Analyst+%7C+Alert+Triage+%26+Incident+Response;%5B*%5D+Deep+Packet+Inspection+(Wireshark+%2F+tcpdump)+%26+Log+Forensics;%5B*%5D+Python+Threat+Intel+Automation+%26+OWASP+Top+10+Analysis" alt="Cyber Terminal Typing" />
-</div>
+```text
+root@fsociety-node:~# cat /etc/motd
 
-<br>
+"Most people look at the interface. They trust the green padlock. They think they're safe.
+ I look at the wire. Every packet leaves a fingerprint. Every intrusion tells a story."
 
-```bash
-┌──(root㉿kali-soc)-[~]
-└─$ ./system_status --profile Mehdi-Khan-Ahamdi
-
-[✔] OPERATOR       :: Amir Mahdi Khan-Ahmadi
-[✔] CLEARANCE      :: SOC Tier 1 Operations | Network Defense | Security Automation
-[✔] ENVIRONMENT    :: Kali Linux / Ubuntu Server / Windows Server (Active Directory)
-[✔] DETECTION      :: SIEM (Wazuh) | IDS/IPS (Suricata) | Packet Forensics (Wireshark)
-[✔] ARSENAL        :: Python | Bash | C | MySQL | Burp Suite | Nmap
-[✔] AVAILABILITY   :: 24/7 Shift Operations Ready [Status: ONLINE]
+┌──────────────────────────────────────────────────────────────────────────┐
+│ OPERATOR    :: Mehdi Khan-Ahmadi                                         │
+│ ROLE        :: SOC Tier 1 Analyst // Packet Forensics // Defense Ops     │
+│ SYSTEM      :: Kali Linux | Ubuntu Server | Windows Active Directory     │
+│ LIVE_NODE   :: [https://aliyaar.ir](https://aliyaar.ir)                                        │
+│ DAEMON      :: MONITORING_ACTIVE [PID: 1337]                             │
+└──────────────────────────────────────────────────────────────────────────┘
 ```
 
----
+### `$ ls -la /opt/operations/`
 
-### 🛡️ LIVE PRODUCTION DEPLOYMENT (`Target Hardening`)
+```text
+drwxr-xr-x  2 root root 4096  Net-HesaB/
+└── Distributed LAN telemetry engine & automated Layer-2 MAC ACL router enforcement (Python, FastAPI, Android).
 
-<table>
-  <tr>
-    <td width="100%">
-      <b>🌐 Aliyar Operational Platform</b> — <a href="https://aliyaar.ir/"><code>https://aliyaar.ir</code></a> &nbsp; <img src="https://img.shields.io/badge/Source_Code-PRIVATE-FF0055?style=flat-square&logo=lock&logoColor=white" /> <img src="https://img.shields.io/badge/Status-ONLINE-00FF41?style=flat-square" />
-      <br><br>
-      <ul>
-        <li><b>Architecture & Ops:</b> End-to-end deployment, domain DNS routing, and production server administration.</li>
-        <li><b>Defensive Hardening:</b> Enforced SSL/TLS (HTTPS) configuration, strict access control policies, and continuous web server log monitoring (<code>access.log</code> / <code>error.log</code>) to detect automated vulnerability scanners and anomalous request spikes.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+drwxr-xr-x  2 root root 4096  SOC-Analyst-Portfolio/
+└── Raw .pcap traffic forensics, tcpdump captures, intrusion triage reports & Python log hunters.
 
----
+-rwx------  1 root root 8192  aliyaar.ir [PRODUCTION_HARDENED]
+└── Live deployment hardened with strict TLS/SSL, access control policies & continuous log surveillance.
+```
 
-### ⚡ TACTICAL & DEFENSIVE STACK
+### `$ cat /proc/arsenal`
 
-<div align="center">
+```text
+DOMAIN               LOADED_MODULES
+───────────────────  ──────────────────────────────────────────────────────────────────
+Packet Forensics     Wireshark, tcpdump, ARP/DNS/ICMP Tunneling Detection, SNI Inspection
+Detection & Triage   Windows Event Logs, Linux auth.log, Suricata IDS/IPS, Wazuh SIEM
+Engineering & Dev    Python, C, Bash, FastAPI, MySQL, Nmap, Burp Suite
+```
 
-![Kali](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
-![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00E5FF)
-![Python](https://img.shields.io/badge/Python_Automation-0D1117?style=for-the-badge&logo=python&logoColor=00FF41)
-![Bash](https://img.shields.io/badge/Bash_Scripting-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF41)
-![C](https://img.shields.io/badge/C_Programming-0D1117?style=for-the-badge&logo=c&logoColor=00E5FF)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00FF41)
-![Windows Server](https://img.shields.io/badge/Windows_Server_&_AD-0D1117?style=for-the-badge&logo=windows&logoColor=00E5FF)
-![Git](https://img.shields.io/badge/Git_Workflow-0D1117?style=for-the-badge&logo=git&logoColor=FF0055)
-
-</div>
-
----
-
-### 📡 LIVE TELEMETRY & CONTRIBUTION MATRIX
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mehdi-Khan-Ahamdi&background=0D1117&border=00FF41&stroke=1F2937&ring=00FF41&fire=00E5FF&currStreakNum=00E5FF&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Mehdi-Khan-Ahamdi/Mehdi-Khan-Ahamdi/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,55:002B11,100:0D1117&height=110&section=footer" width="100%" />
-</div>
+```text
+root@fsociety-node:~# echo "01000110 01010011 01001111 01000011"
+[!] Connection encrypted. Watch the packets.
+```
