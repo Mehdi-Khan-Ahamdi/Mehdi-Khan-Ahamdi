@@ -2,6 +2,10 @@
   <img src="./assets/crimson-hud-header.svg" alt="Mehdi Khan-Ahmadi" width="100%" />
 </div>
 
+<div align="center">
+  <img src="./assets/live-threat-monitor.svg" alt="Blue Team Packet Interception & Telemetry" width="100%" />
+</div>
+
 ---
 
 ### About
