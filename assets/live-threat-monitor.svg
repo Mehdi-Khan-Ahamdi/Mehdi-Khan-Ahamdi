@@ -1,68 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%" height="100%">
-  <rect width="1200" height="175" fill="#050505" />
-  <rect x="1" y="1" width="1198" height="173" fill="none" stroke="#2e060c" stroke-width="1" />
-  <line x1="410" y1="0" x2="410" y2="175" stroke="#24050a" stroke-width="1" />
-  <line x1="830" y1="0" x2="830" y2="175" stroke="#24050a" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="100%" height="100%">
+  
+  <rect width="1200" height="185" fill="#050505" />
+  <rect x="1" y="1" width="1198" height="183" fill="none" stroke="#2e060c" stroke-width="1" />
+  <line x1="410" y1="0" x2="410" y2="185" stroke="#24050a" stroke-width="1" />
+  <line x1="830" y1="0" x2="830" y2="185" stroke="#24050a" stroke-width="1" />
 
-  <text x="22" y="26" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">
-    [01] WIRE_ENTROPY_TRACE
+  
+  <text x="22" y="26" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">
+    [01] PERIMETER_&amp;_L2_INTERCEPTION
   </text>
   <line x1="22" y1="36" x2="388" y2="36" stroke="#1f0408" stroke-width="1" />
 
-  <line x1="22" y1="72" x2="388" y2="72" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="2 3" />
-  <line x1="22" y1="104" x2="388" y2="104" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="2 3" />
-  <line x1="22" y1="136" x2="388" y2="136" stroke="#1a1a1a" stroke-width="0.8" stroke-dasharray="2 3" />
+  
+  <rect x="24" y="54" width="88" height="38" fill="#120205" stroke="#660014" stroke-width="1" />
+  <text x="68" y="70" text-anchor="middle" fill="#ff4d6d" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="10" font-weight="700">EXT_SRC</text>
+  <text x="68" y="83" text-anchor="middle" fill="#8c8c8c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="8.5">185.220.101.44</text>
 
-  <polyline points="22,126 55,125 65,128 75,124 115,126 125,84 131,134 137,56 143,130 149,92 155,126 215,126 225,122 232,129 240,126 285,126 291,62 297,135 303,48 309,128 316,126 388,126" fill="none" stroke="#d90429" stroke-width="1.4" />
+  
+  <line x1="112" y1="73" x2="162" y2="73" stroke="#590916" stroke-width="1.5" />
+  <circle cx="114" cy="73" r="3" fill="#ff1a3c">
+    <animate attributeName="cx" from="114" to="159" dur="1.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;1;0" dur="1.6s" repeatCount="indefinite" />
+  </circle>
 
-  <line x1="22" y1="44" x2="22" y2="146" stroke="#ff1a3c" stroke-width="1" stroke-opacity="0.8">
-    <animate attributeName="x1" from="22" to="388" dur="3.2s" repeatCount="indefinite" />
-    <animate attributeName="x2" from="22" to="388" dur="3.2s" repeatCount="indefinite" />
-  </line>
+  
+  <rect x="162" y="54" width="88" height="38" fill="#1a0307" stroke="#ff1a3c" stroke-width="1.2" />
+  <text x="206" y="70" text-anchor="middle" fill="#ffffff" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="10" font-weight="700">IDS / ACL</text>
+  <text x="206" y="83" text-anchor="middle" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="8.5">eth0 // FILTER</text>
 
-  <text x="22" y="162" fill="#666666" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="10" letter-spacing="1">
-    DELTA_T: 0.004ms  |  ANOMALY_PEAK: 0.94 (SYN_SCAN)
+  
+  <rect x="181" y="98" width="50" height="16" fill="#ff1a3c">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite" />
+  </rect>
+  <text x="206" y="109" text-anchor="middle" fill="#050505" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="9.5" font-weight="700">DROP</text>
+
+  
+  <line x1="250" y1="73" x2="300" y2="73" stroke="#2e2e2e" stroke-width="1" stroke-dasharray="3 3" />
+  <path d="M 271 68 L 279 78 M 279 68 L 271 78" stroke="#ff1a3c" stroke-width="1.5" />
+
+  
+  <rect x="300" y="54" width="88" height="38" fill="#0a0a0a" stroke="#333333" stroke-width="1" />
+  <text x="344" y="70" text-anchor="middle" fill="#d9d9d9" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="10" font-weight="700">LAN_CORE</text>
+  <text x="344" y="83" text-anchor="middle" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="8.5">10.0.0.0/24</text>
+
+  
+  <text x="22" y="138" fill="#8c8c8c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="10.5">
+    RULE  : ET SCAN Potential TCP SYN Scan
+  </text>
+  <text x="22" y="160" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="10.5" font-weight="700">
+    ACTION: iptables DROP + MAC_ACL_BAN
   </text>
 
-  <text x="432" y="26" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">
-    [02] SK_BUFF // SOCKET_AUTOPSY
+  
+  <text x="432" y="26" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">
+    [02] LIVE_PACKET_&amp;_LOG_STREAM
   </text>
   <line x1="432" y1="36" x2="808" y2="36" stroke="#1f0408" stroke-width="1" />
 
-  <text x="432" y="60" fill="#a3a3a3" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11.5">
-    03:41:09.00412  sk_buff@0xffff88801a4c2000
+  <text x="432" y="60" fill="#d90429" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">
+    03:41:09.00412 IP 185.220.101.44.54912 &gt; 10.0.0.12.443
   </text>
-  <text x="432" y="81" fill="#d90429" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11.5">
-    SRC 185.220.101.44:54912 -&gt; DST 10.0.0.12:443
+  <text x="432" y="82" fill="#a3a3a3" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">
+    Flags [S], cksum 0x9f1c, seq 991827364, win 1024
   </text>
-  <text x="432" y="102" fill="#a3a3a3" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11.5">
-    TCP_FLAGS: 0x02 [SYN]  |  TTL: 50  |  WIN: 1024
+  <text x="432" y="104" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">
+    0x0000: 4500 0028 4a19 4000 3206 8248 b9dc 652c
   </text>
-  <text x="432" y="123" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">
-    ACTION: L2_MAC_ACL_DROP -&gt; HOST_QUARANTINED
+  <text x="432" y="128" fill="#e5e5e5" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">
+    EVTX [4625] Failed Logon | auth.log: Invalid user
   </text>
-  <text x="432" y="148" fill="#595959" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">
-    root@kali:~# dissecting raw frame...
-    <animate attributeName="opacity" values="1;0.25;1" dur="1.1s" repeatCount="indefinite" />
+  <text x="432" y="156" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">
+    kali@soc:~$ tshark -r cap.pcap -Y "tcp.flags.syn==1"
   </text>
+  <rect x="782" y="146" width="7" height="12" fill="#ff1a3c">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
 
-  <text x="852" y="26" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">
-    [03] CLINICAL_POSTURE
+  
+  <text x="852" y="26" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">
+    [03] BLUE_TEAM_POSTURE
   </text>
   <line x1="852" y1="36" x2="1178" y2="36" stroke="#1f0408" stroke-width="1" />
 
-  <text x="852" y="60" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">PERIMETER_STATE</text>
-  <text x="1178" y="60" text-anchor="end" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700">COMPROMISED</text>
+  <text x="852" y="62" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">DETECTION_ENGINE</text>
+  <text x="1178" y="62" text-anchor="end" fill="#e5e5e5" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">SURICATA / WAZUH</text>
 
-  <text x="852" y="83" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">INSPECTION_DEPTH</text>
-  <text x="1178" y="83" text-anchor="end" fill="#e5e5e5" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">L2_FRAME -&gt; RING_0</text>
+  <text x="852" y="86" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">L2_CONTAINMENT</text>
+  <text x="1178" y="86" text-anchor="end" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700">MAC_ACL [ACTIVE]</text>
 
-  <text x="852" y="106" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">FALSE_POSITIVES</text>
-  <text x="1178" y="106" text-anchor="end" fill="#e5e5e5" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">ISOLATED &amp; PURGED</text>
+  <text x="852" y="110" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">PACKET_ANALYSIS</text>
+  <text x="1178" y="110" text-anchor="end" fill="#e5e5e5" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">TSHARK / TCPDUMP</text>
 
-  <text x="852" y="129" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">LIVE_NODE</text>
-  <text x="1178" y="129" text-anchor="end" fill="#d90429" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">aliyaar.ir [TLS]</text>
+  <text x="852" y="134" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">LOG_CORRELATION</text>
+  <text x="1178" y="134" text-anchor="end" fill="#e5e5e5" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">WIN_EVTX / SYSLOG</text>
 
-  <text x="852" y="152" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">REM_CYCLE</text>
-  <text x="1178" y="152" text-anchor="end" fill="#ff1a3c" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11" font-weight="700">TERMINATED</text>
+  <text x="852" y="158" fill="#737373" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">MONITORED_HOST</text>
+  <text x="1178" y="158" text-anchor="end" fill="#d90429" font-family="&#39;SFMono-Regular&#39;, Consolas, Menlo, monospace" font-size="11">ALIYAAR.IR [TLS]</text>
 </svg>
