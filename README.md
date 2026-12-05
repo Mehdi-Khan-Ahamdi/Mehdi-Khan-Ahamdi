@@ -54,10 +54,6 @@
   <img src="https://streak-stats.demolab.com?user=Mehdi-Khan-Ahamdi&background=070103&border=660014&stroke=3d000c&ring=ff002b&fire=ff002b&currStreakNum=ffffff&sideNums=ff002b&currStreakLabel=ff002b&sideLabels=f8d7da&dates=a34857" height="175" />
 </div>
 
-<div align="center">
-  <img src="https://ssr-contributions-svg.vercel.app/_/Mehdi-Khan-Ahamdi?chart=3dbar&flatten=2&theme=red&dark=true" width="95%" />
-</div>
-
 ```diff
 - root@crimson-node:~# dmesg | tail -n 1
 - [99999.1337] CRITICAL: Your connection has already been captured, dissected, and archived.
