@@ -38,6 +38,18 @@
 
 ---
 
+### `root@crimson-node:~# tcpdump -nn -X -c 1 'tcp[tcpflags] & tcp-syn != 0'`
+
+```diff
+- 03:14:07.133700 IP 185.220.101.44.54912 > 10.0.0.12.443: Flags [S], seq 991827364, win 1024, length 0
+-   0x0000:  4500 0028 1337 4000 3206 b92a b9dc 652c  E..(.7@.2..*..e,
+-   0x0010:  0a00 000c d680 01bb 3b1d 9a74 0000 0000  ........;..t....
+-   0x0020:  5002 0400 9f1c 0000 4653 4f43 4945 5459  P.......FSOCIETY
+- [!] VERDICT :: STEALTH_SYN_PROBE_IDENTIFIED -> SOURCE_ISOLATED // EVIDENCE_ARCHIVED
+```
+
+---
+
 ### `root@crimson-node:~# ./inspect_arsenal.sh --crimson`
 
 ```diff
@@ -47,11 +59,31 @@
 - [04 // SYSTEMS_&_CODE]     :: Python, C, Bash, FastAPI, MySQL, VirtualBox
 ```
 
+<details>
+<summary><code>[+] EXPAND_INCIDENT_RESPONSE_PROTOCOL (PICERL)</code></summary>
+
+<br>
+
+```diff
+- [1. PREPARATION]    :: Hardening baselines, SIEM rule tuning, packet capture sensors & log retention.
+- [2. IDENTIFICATION] :: Alert triage (True vs. False Positive), IOC extraction & anomalous stream correlation.
+- [3. CONTAINMENT]    :: Immediate Layer-2 MAC ACL isolation, firewall IP block & compromised session revocation.
+- [4. ERADICATION]    :: Removing malicious payloads, unauthorized accounts & persistence mechanisms.
+- [5. RECOVERY]       :: Validating system integrity before restoring production traffic.
+- [6. LESSONS LEARNED]:: Documenting root cause & writing new detection signatures to close blind spots.
+```
+
+</details>
+
 ---
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mehdi-Khan-Ahamdi&theme=radical" height="175" />
   <img src="https://streak-stats.demolab.com?user=Mehdi-Khan-Ahamdi&background=070103&border=660014&stroke=3d000c&ring=ff002b&fire=ff002b&currStreakNum=ffffff&sideNums=ff002b&currStreakLabel=ff002b&sideLabels=f8d7da&dates=a34857" height="175" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Mehdi-Khan-Ahamdi/Mehdi-Khan-Ahamdi/output/github-snake-dark.svg" alt="crimson-snake" width="95%" />
 </div>
 
 ```diff
