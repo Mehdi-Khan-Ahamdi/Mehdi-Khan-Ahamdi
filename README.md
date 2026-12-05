@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050001,50:6b0014,100:e60026&height=230&section=header&text=MEHDI%20KHAN-AHMADI&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=SOC%20TIER%201%20ANALYST%20%2F%2F%20PACKET%20FORENSICS%20%2F%2F%20SYSTEM%20DEFENSE&descAlignY=56&descColor=ffccd5&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050001,50:6b0014,100:e60026&height=210&section=header&text=MEHDI%20KHAN-AHMADI&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=SOC%20TIER%201%20ANALYST%20%2F%2F%20PACKET%20FORENSICS%20%2F%2F%20SYSTEM%20DEFENSE&descAlignY=56&descColor=ffccd5&animation=fadeIn" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2400&pause=800&color=FF002B&background=00000000&center=true&vCenter=true&width=800&lines=%5BCRITICAL_ALERT%5D+ZERO_TRUST_DAEMON+%3A%3A+ARMED+%5BPID%3A+1337%5D;%22Every+packet+bleeds+metadata.+I+trace+the+artery.%22;root%40crimson-node%3A~%23+tcpdump+-i+any+-nn+-vvv+%22tcp%5B13%5D%262!%3D0%22" alt="Crimson Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2400&pause=800&color=FF002B&background=00000000&center=true&vCenter=true&width=720&lines=%5BCRITICAL_ALERT%5D+ZERO_TRUST_DAEMON+%3A%3A+ARMED+%5BPID%3A+1337%5D;%22Every+packet+bleeds+metadata.+I+trace+the+artery.%22;root%40crimson-node%3A~%23+tcpdump+-i+any+-nn+-vvv+%22tcp%5B13%5D%262!%3D0%22" alt="Crimson Terminal" />
 </div>
 
 <p align="center">
@@ -50,12 +50,12 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mehdi-Khan-Ahamdi&show_icons=true&bg_color=070103&title_color=ff002b&text_color=f8d7da&icon_color=ff002b&border_color=660014&rank_icon=github" height="170" />
-  <img src="https://streak-stats.demolab.com?user=Mehdi-Khan-Ahamdi&background=070103&border=660014&stroke=3d000c&ring=ff002b&fire=ff002b&currStreakNum=ffffff&sideNums=ff002b&currStreakLabel=ff002b&sideLabels=f8d7da&dates=a34857" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mehdi-Khan-Ahamdi&theme=radical" height="175" />
+  <img src="https://streak-stats.demolab.com?user=Mehdi-Khan-Ahamdi&background=070103&border=660014&stroke=3d000c&ring=ff002b&fire=ff002b&currStreakNum=ffffff&sideNums=ff002b&currStreakLabel=ff002b&sideLabels=f8d7da&dates=a34857" height="175" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehdi-Khan-Ahamdi&bg_color=070103&color=ff002b&line=ff002b&point=ffffff&area=true&area_color=590011&hide_border=false&border_color=660014&custom_title=INTRUSION%20%26%20COMMIT%20HEARTBEAT" width="98%" />
+  <img src="https://ssr-contributions-svg.vercel.app/_/Mehdi-Khan-Ahamdi?chart=3dbar&flatten=2&theme=red&dark=true" width="95%" />
 </div>
 
 ```diff
